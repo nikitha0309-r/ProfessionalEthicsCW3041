@@ -1,6 +1,6 @@
 ## 5.1 Accessibility and the SE Code
 
-In Part 1 we pointed out that DoHabit follows the system's light and dark mode, but that this did not show the app was accessible (Issue 4). In Part 2 we tested the main screens against WCAG 2.2 Level AA (W3C, 2023) by using the app with the keyboard only, checking the browser's accessibility tree and measuring colour contrast. Five of the nine tests failed (see Appendix: Section 5 Test Log, S5-T1 to S5-T9). This section applies clauses 1.07 and 3.10 of the SE Code to these results.
+In Part 1 we pointed out that DoHabit follows the system's light and dark mode, but that this did not show the app was accessible (Issue 4). In Part 2 we tested the main screens against WCAG 2.2 Level AA (World Wide Web Consortium, 2024) by using the app with the keyboard only, checking the browser's accessibility tree and measuring colour contrast. Five of the nine tests failed (see Appendix: Section 5 Test Log, S5-T1 to S5-T9). This section applies clauses 1.07 and 3.10 of the SE Code (ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices, 1999) to these results.
 
 ### Clause 1.07: diverges
 
