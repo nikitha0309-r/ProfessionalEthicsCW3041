@@ -25,7 +25,7 @@ Any significant behaviour changes affectively instilled in users will inevitably
 
 This could be a good or bad thing; on one hand, a user may have used DoHabit to successfully develop certain habits in an effort towards self-improvement, such as making sure they compliment someone each day, resulting in a positive impact on those close to them, or even those more distant.
 
-On the other hand, a user may, at first, find the app to be useful but then develop an obsession with maintaining their habit streaks, perhaps drawing them away from loved ones in relentless pursuit of a higher number, with the loss of a streak potentially having a noticeably negative and sudden impact on their mental health, and by extension their attitude towards the people around them.
+On the other hand, a user may, at first, find the app to be useful but then develop an obsession with maintaining their habit streaks, perhaps drawing them away from loved ones in relentless pursuit of a higher number, with the loss of a streak potentially having a noticeably negative and sudden impact on their mental health, and by extension their attitude towards the people around them. Someone within this category would likely check the app overly frequently, something which has been shown to have a significant negative impact on satisfaction within romantic relatiionships (Beukeboom & Pollman, 2021) and friendships (Sun & Samp, 2015).
 
 ## Users' Employer(s)
 There are two main ways DoHabit may have a noteworthy affect on a user's employer.
@@ -35,3 +35,7 @@ In one case, the methods used by the app may be effective, potentially leading t
 In the other case, however, a user could, as previously decribed, become obsessed with the app, potentially prioritising habits over completing work or simply experiencing a negative change in their mental health, causing decreased productivity. In this case, the user's employer's view of them may be negatively influenced.
 
 # NEED TO ADD EVIDENCE OF EFFECTS FROM/ON STAKEHOLDERS
+References:
+- Streaking to Success: The Effects of Highlighting Streaks on Student Effort and Achievement (Aulagnon et al., 2024)
+- Partner phubbing: Why using your phone during interactions with your partner can be detrimental for your relationship (Beukeboom & Pollman, 2021)
+- "Phubbing is happening to you": examining predictors and effects of phubbing behaviour in friendships (Sun & Samp, 2015)
