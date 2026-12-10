@@ -9,11 +9,11 @@
 
 | S.No. | Name | Student ID | Report section |
 |:---:|---|:---:|---|
-| 1 | Shawn Chan | 20590530 | |
-| 2 | Ivan Khomiakov | 20613314 | |
-| 3 | Jeremy Mwakio Kilei | 20579147 | |
-| 4 | Nikitha Rajagopalan | 20595637 | |
-| 5 | Christopher Wood | 20683271 | |
+| 1 | Shawn Chan | 20590530 | Privacy & Transparency |
+| 2 | Ivan Khomiakov | 20613314 | Data Control & Portability |
+| 3 | Jeremy Mwakio Kilei | 20579147 | Accessibility,Critical Reflections & Recommendations |
+| 4 | Nikitha Rajagopalan | 20595637 | Behavioural Influence & Ethical Theories |
+| 5 | Christopher Wood | 20683271 | Introduction & Stakeholder Analysis |
 
 ---
 
