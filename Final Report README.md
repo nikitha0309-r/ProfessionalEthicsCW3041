@@ -133,9 +133,9 @@ DoHabit protects privacy by design but explains too little to users, and its acc
 | [Section5_1_Accessibility_and_SE_Code.md](Section5_1_Accessibility_and_SE_Code.md) | Section 5.1 draft |
 | [Section5_2_Critical_Reflection.md](Section5_2_Critical_Reflection.md) | Section 5.2 draft |
 | [Section5_3_Recommendations.md](Section5_3_Recommendations.md) | Section 5.3 draft |
-| `S4-T*.png`, `17th nov*`, `18th_nov*`, `19th_nov*` | Section 4 screenshot evidence |
-| `S5-T*.jpg` | Section 5 screenshot evidence |
-| `Fig1_stakeholder_map.png`, `Fig2_walking_streak.png` | Figures used in this README and the report |
+| [Section 4 screenshots](Section4%20Screenshots.md) | Section 4 screenshot evidence (`S4-T*`, `17th nov*`, `18th_nov*`, `19th_nov*`) |
+| [Section 5 screenshots](Section5%20Test%20Log%20and%20Evidence.md#appendix--screenshots) | Section 5 screenshot evidence (`S5-T*.jpg`) |
+| [Fig1_stakeholder_map.png](Fig1_stakeholder_map.png), [Fig2_walking_streak.png](Fig2_walking_streak.png) | Figures used in this README and the report |
 
 ---
 
