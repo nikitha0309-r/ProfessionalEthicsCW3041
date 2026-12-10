@@ -1,0 +1,72 @@
+[
+  {
+    "store_id": 1,
+    "key": "dohabit-achievements-storage",
+    "value": {
+      "state": {
+        "unlockedAt": {
+          "fresh-start": 1796802379843.0,
+          "first-note": 1796802783551.0
+        }
+      },
+      "version": 0
+    }
+  },
+  {
+    "store_id": 1,
+    "key": "dohabit-habits-storage",
+    "value": {
+      "state": {
+        "habits": [
+          {
+            "id": "5c077cff-b838-47a5-a0b4-35cb9b844f26",
+            "title": "Pull-ups",
+            "frequency": 1,
+            "colorIndex": 0,
+            "iconTitle": "yoga",
+            "completedDays": [],
+            "currentProgress": 0,
+            "lastActivityDate": "2026-12-09",
+            "createdAt": 1796802379837.0
+          }
+        ]
+      },
+      "version": 2
+    }
+  },
+  {
+    "store_id": 1,
+    "key": "dohabit-notes-storage",
+    "value": {
+      "state": {
+        "notes": [
+          {
+            "id": "6dc88c62-c033-4dda-ae55-731f4d1a519d",
+            "habitId": {
+              "$undefined": true
+            },
+            "streak": {
+              "$undefined": true
+            },
+            "text": "Hello Diary!",
+            "createdAt": 1796802783541.0
+          }
+        ]
+      },
+      "version": 1
+    }
+  },
+  {
+    "store_id": 1,
+    "key": "dohabit-user-storage",
+    "value": {
+      "state": {
+        "user": {
+          "clientId": "0d1aa10a-60f9-430d-9871-3a7da4cbbdd4",
+          "createdAt": 1793584082814.0
+        }
+      },
+      "version": 0
+    }
+  }
+]

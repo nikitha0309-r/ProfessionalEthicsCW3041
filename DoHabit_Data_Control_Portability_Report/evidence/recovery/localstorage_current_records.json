@@ -1,0 +1,21 @@
+[
+  {
+    "key": "i18nextLng",
+    "value": "en"
+  },
+  {
+    "key": "dohabit-settings-storage",
+    "value": {
+      "state": {
+        "settings": {
+          "isAnimationsEnabled": true,
+          "calendarHighlightToday": true,
+          "calendarShowDayNames": true,
+          "calendarShowDayNumbers": true,
+          "hasSeenWelcome": true
+        }
+      },
+      "version": 0
+    }
+  }
+]

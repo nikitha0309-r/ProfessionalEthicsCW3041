@@ -1,0 +1,156 @@
+{
+  "report_word_count_including_headings_tables_and_captions": 1269,
+  "original_autopsy_files_preserved": 17,
+  "files": [
+    {
+      "path": "evidence/autopsy/content/favicon.ico",
+      "size": 370070,
+      "sha256": "39f72feda4150fd44ff3b8a370a1e6cad14faeea40f75a496c211d599d66e65e"
+    },
+    {
+      "path": "evidence/autopsy/content/generator_logo.png",
+      "size": 54820,
+      "sha256": "1445f1a2144d7924fd772690922c21abd58d889bd07ca8ba95d7e157bd112b6c"
+    },
+    {
+      "path": "evidence/autopsy/content/index.css",
+      "size": 2087,
+      "sha256": "b3bcf8b08b945fe09fd35507355ca7437a0eed25fb2ac1d207ca46e6745ba4fc"
+    },
+    {
+      "path": "evidence/autopsy/content/Keyword_Hits.html",
+      "size": 2199,
+      "sha256": "7b94ef55dfee05ded3f393d3d1453b8504e4192dac84d919593dc77998a8e4d3"
+    },
+    {
+      "path": "evidence/autopsy/content/Keyword_Hits.png",
+      "size": 1243,
+      "sha256": "8c512b8f857aadf0a5facbd0a8375aa766ae8023895ef2263d42cdb1160f390f"
+    },
+    {
+      "path": "evidence/autopsy/content/Metadata.html",
+      "size": 2619,
+      "sha256": "b33bf4bd57f509137c3c85a000e8c2b8bbf8726861f5357519e7f6471bc2e143"
+    },
+    {
+      "path": "evidence/autopsy/content/Metadata.png",
+      "size": 407,
+      "sha256": "bdfb0b252aed07831d78b1591375dc6c5fc3f7b968e334a97edc84ee3d76821f"
+    },
+    {
+      "path": "evidence/autopsy/content/nav.html",
+      "size": 1106,
+      "sha256": "ffd1f3b09903e1666b0bfb2beceb198e13a4b466168d878e62eee1942c732b29"
+    },
+    {
+      "path": "evidence/autopsy/content/star.png",
+      "size": 674,
+      "sha256": "929ebe36cefb5b7c8f998243a3cff97c1b77706ff02971a1fa5871e48b95420b"
+    },
+    {
+      "path": "evidence/autopsy/content/summary.html",
+      "size": 3060,
+      "sha256": "3ff11920b8047a9226c95dafbfc31f7925aad8465f31183ffc2a92c8e867ab29"
+    },
+    {
+      "path": "evidence/autopsy/content/summary.png",
+      "size": 290,
+      "sha256": "99ec159f0e7fdcd761272e80e48713c07340ee79fb24f0ac9c28adb76fc2a206"
+    },
+    {
+      "path": "evidence/autopsy/content/Tagged_Files.html",
+      "size": 580,
+      "sha256": "33ee345413a71512d5d5d93f931d03cea9cd865cb949e070752968b7d2845ab0"
+    },
+    {
+      "path": "evidence/autopsy/content/Tagged_Files.png",
+      "size": 559,
+      "sha256": "ce498cae9b9fda5b25b2c3acf85ba080c5a2abd5daadada627a425d1f62f4ad1"
+    },
+    {
+      "path": "evidence/autopsy/content/Tagged_Images.html",
+      "size": 526,
+      "sha256": "8380dc5190206991d9151c04724769fd580780a97ed5f0608ec5de4528dd1d2a"
+    },
+    {
+      "path": "evidence/autopsy/content/Tagged_Results.html",
+      "size": 464,
+      "sha256": "ec1b0f344f7950e2de27683ddaf949a70d7f6c3d9571a0030eccfca108fb2dff"
+    },
+    {
+      "path": "evidence/autopsy/content/Tagged_Results.png",
+      "size": 559,
+      "sha256": "ce498cae9b9fda5b25b2c3acf85ba080c5a2abd5daadada627a425d1f62f4ad1"
+    },
+    {
+      "path": "evidence/autopsy/index.html",
+      "size": 1528,
+      "sha256": "21ac778242fbab33207e1f7d82b395c3eead8ba5a506516be66cca76d420f97d"
+    },
+    {
+      "path": "evidence/autopsy/report.html",
+      "size": 585,
+      "sha256": "1c1db36aa38b4ef63be46f5ec53b9dc75e45c4e3d3a4e2982a25b8e1ef580dbd"
+    },
+    {
+      "path": "evidence/backup/DoHabit_backup_2026-12-10_16-44.json",
+      "size": 1310,
+      "sha256": "b7ba75473ad96f107a9cd9222dc2b7749e13600972a2afe897511cc37fdea6ab"
+    },
+    {
+      "path": "evidence/backup/encryption-evidence.json",
+      "size": 1586,
+      "sha256": "0af5590bbd87da43aef075219032153793d45564ddccdd807447623ad050e3ec"
+    },
+    {
+      "path": "evidence/recovery/cache_results.json",
+      "size": 10337,
+      "sha256": "ee366d598607438d74eab7901020e56efd3f7492eafa78c1f4a591e2f4eaf217"
+    },
+    {
+      "path": "evidence/recovery/findings.json",
+      "size": 2400,
+      "sha256": "987940067d43357bcba6614b3b473be4f3dfc36f8139f3f1e35822273b2e0e18"
+    },
+    {
+      "path": "evidence/recovery/findings.txt",
+      "size": 2192,
+      "sha256": "4505bb108488788bb6cb2c557a41913a8cf9ebf535401c362e66f65b71f378c4"
+    },
+    {
+      "path": "evidence/recovery/indexeddb_current_records.json",
+      "size": 1567,
+      "sha256": "0ff55fc6fc53af0d3da1eec00d696e7e871f47add5a12f188ed1194f9426d2eb"
+    },
+    {
+      "path": "evidence/recovery/localstorage_current_records.json",
+      "size": 416,
+      "sha256": "24c8e721d6b376e8cde71c667439f2fb4e3b13a444f088fccaa5c031f9e6a352"
+    },
+    {
+      "path": "evidence/recovery/source_manifest.json",
+      "size": 7950,
+      "sha256": "fb0bc2782e214acf7db44e6fcd691b5edfba23168b32094b5523cb28bac75f72"
+    },
+    {
+      "path": "evidence/recovery/validated_carving_results.json",
+      "size": 3765,
+      "sha256": "6a5212b06f78701a01fcc42a95b182f8ac303e8a36eac57b36cb3502f0b3e2c5"
+    },
+    {
+      "path": "images/password-export-backup.png",
+      "size": 56737,
+      "sha256": "00cf20ff82956c146521301f7435ef82dc66ebeaaf5a5e0bf3bb6fb3f5fbe54a"
+    },
+    {
+      "path": "images/password-import-backup.png",
+      "size": 52866,
+      "sha256": "00b5ef10581aceab15aabac37e41dbed722c2c21e032c8a8cd887508d8017a26"
+    },
+    {
+      "path": "README.md",
+      "size": 9468,
+      "sha256": "528b05736ee600306e3886dff8494434a40de92dceda03c6a5343cce943039de"
+    }
+  ]
+}

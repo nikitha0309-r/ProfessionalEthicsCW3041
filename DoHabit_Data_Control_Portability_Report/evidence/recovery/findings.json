@@ -1,0 +1,71 @@
+{
+  "target": "Roses are red",
+  "target_found": false,
+  "source_folder": "Firefox profile storage/default/https+++dohabit.app (supplied snapshot)",
+  "source_files": 44,
+  "source_sha256_unchanged": true,
+  "working_copy_sha256_unchanged": true,
+  "source_database_last_modified_utc": {
+    "cache\\caches.sqlite": "2026-12-09T08:12:42.656937+00:00",
+    "idb\\2728594770keeryovtasl-.sqlite": "2026-12-09T08:12:40.182265+00:00",
+    "ls\\data.sqlite": "2026-11-02T04:22:20.062299+00:00"
+  },
+  "current_indexeddb_record_count": 4,
+  "current_diary_notes": [
+    {
+      "id": "6dc88c62-c033-4dda-ae55-731f4d1a519d",
+      "habitId": {
+        "$undefined": true
+      },
+      "streak": {
+        "$undefined": true
+      },
+      "text": "Hello Diary!",
+      "createdAt": 1796802783541.0
+    }
+  ],
+  "wal_sizes": {
+    "cache\\caches.sqlite-wal": 0,
+    "idb\\2728594770keeryovtasl-.sqlite-wal": 0
+  },
+  "cache_files_decoded_and_checksums_verified": 34,
+  "cache_decode_errors": [],
+  "inactive_decodable_blocks": [
+    {
+      "database": "idb\\2728594770keeryovtasl-.sqlite",
+      "offset": 23223,
+      "page": 6,
+      "page_offset": 2743,
+      "compressed_bytes": 236,
+      "decoded_bytes": 320,
+      "matches_active_blob": true,
+      "structured_clone_header": true,
+      "target_hits": [],
+      "in_active_cell": false,
+      "in_freeblock": false,
+      "decoded_value": {
+        "state": {
+          "notes": [
+            {
+              "id": "6dc88c62-c033-4dda-ae55-731f4d1a519d",
+              "habitId": {
+                "$undefined": true
+              },
+              "streak": {
+                "$undefined": true
+              },
+              "text": "Hello Diary!",
+              "createdAt": 1796802783541.0
+            }
+          ]
+        },
+        "version": 1
+      }
+    }
+  ],
+  "limitations": [
+    "Only the supplied copied DoHabit origin folder was examined; no full disk image or unallocated filesystem space was supplied.",
+    "No target phrase was found in active decoded records, complete recoverable Snappy blocks from SQLite files, raw ASCII/UTF-16 searches, or the 34 decoded cache bodies.",
+    "Malformed, partially overwritten or differently encoded fragments may not be recoverable by this method; failure to find the phrase does not establish permanent erasure."
+  ]
+}

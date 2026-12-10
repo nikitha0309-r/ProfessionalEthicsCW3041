@@ -1,0 +1,181 @@
+{
+  "source": "Firefox profile storage/default/https+++dohabit.app (supplied snapshot)",
+  "files": {
+    ".metadata-v2": {
+      "size": 99,
+      "sha256": "4102dbb3f3ef2557bb1190095851e73579fa384d2ede9aa0d36296e40c568fa5"
+    },
+    "cache\\.padding": {
+      "size": 8,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "cache\\caches.sqlite": {
+      "size": 131072,
+      "sha256": "d02d58ce8b2a56fff34ce4cc1a0b6c95c928cf4fa79c3672512a6f1302436e7f"
+    },
+    "cache\\caches.sqlite-shm": {
+      "size": 32768,
+      "sha256": "019bed6b1697808073b0708c335b7a7c7d69840b09aa14818140b3baa79f206b"
+    },
+    "cache\\caches.sqlite-wal": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cache\\morgue\\0\\{4932688f-0c31-4697-bf6e-a17107d71200}.final": {
+      "size": 4937,
+      "sha256": "90783febdb9fed5399aacacf9a47b8524d247cc6e7e2916d3dbdd665f7d002a2"
+    },
+    "cache\\morgue\\100\\{981a7694-f72e-4270-bb14-661ea49fe364}.final": {
+      "size": 5971,
+      "sha256": "89c280f2686f7d776de507a7296ed1c1fee0c6a6ea114775259c063dc18eb7ec"
+    },
+    "cache\\morgue\\108\\{79015be3-88f4-4a4e-b1c4-aa1995b0976c}.final": {
+      "size": 4051,
+      "sha256": "f3914a0de5d53f7616a7fb6130e32c6335b613fa0d324e98827ab36bf111df18"
+    },
+    "cache\\morgue\\110\\{3204ce3e-cda8-4c55-afd6-684aaa26696e}.final": {
+      "size": 4732,
+      "sha256": "c24d362ade424118bfba4335d6d42777e84dce134d29825f1c584885767798d4"
+    },
+    "cache\\morgue\\116\\{14e15bad-172b-4416-991a-74354f3a7774}.final": {
+      "size": 5726,
+      "sha256": "2e571455938bdcc94cb204c4a9d2997591cb7069e4fa4ac4b23325eab7c68171"
+    },
+    "cache\\morgue\\118\\{53fa4dfc-721f-4db6-900e-ceeedb2e7e76}.final": {
+      "size": 4721,
+      "sha256": "fd492bd490c43794ebca05092e909134aa506636bd74c08ac6ec90ae7a5414e9"
+    },
+    "cache\\morgue\\139\\{9d192231-d778-4574-ab91-5e92eccd598b}.final": {
+      "size": 4029,
+      "sha256": "1d8df99a0be20e9fc5ac57f00360211452582678630c28657f873ee2551e8ec4"
+    },
+    "cache\\morgue\\146\\{d56a2dbf-4dbe-4f8d-962a-8fafeb796b92}.final": {
+      "size": 3113,
+      "sha256": "ce11d943e226e87d16f6f11cdf779d234b0bdc0ec5b841236cf44887cd99cc55"
+    },
+    "cache\\morgue\\164\\{16773da0-ddae-4fe6-a1c2-e3ad2d0ba9a4}.final": {
+      "size": 5939,
+      "sha256": "ec3a824a3f6293e4b7ba4da75c0205098ec11f3c7a4884c793c896e924d25bed"
+    },
+    "cache\\morgue\\164\\{40cf158d-a5f6-44df-bbe6-d0d9187f24a4}.final": {
+      "size": 6597,
+      "sha256": "accfaa3790bdba94d88f76830abcd2abf01ee16d2d25bda2cc362d30c1ddcba7"
+    },
+    "cache\\morgue\\167\\{406ca217-e888-4cfe-a4f8-983c0498a1a7}.final": {
+      "size": 592058,
+      "sha256": "3b5207f766faca6ea5018348a23ef858652f3358c844da102aa6577f1d16fc01"
+    },
+    "cache\\morgue\\169\\{5402ccfd-0069-4dcd-9f1e-9390d77bc1a9}.final": {
+      "size": 3476,
+      "sha256": "252f48fc03c09f382219cc11be151454ea212bc8ff16417b13355cbc12f13e75"
+    },
+    "cache\\morgue\\173\\{cc2df144-175f-48a8-93fb-13ebcaa23bad}.final": {
+      "size": 12256,
+      "sha256": "eeb5a65a44782eb24ccec747a8da3df789ed0c1e0b8c413b449abe715b19fdb0"
+    },
+    "cache\\morgue\\18\\{4aa151de-cfb5-4ae7-9e35-9f13eef84512}.final": {
+      "size": 7893,
+      "sha256": "d508bcdd7272cf60389cae2fbb0826f3e5556058966b897a197470e9679ec167"
+    },
+    "cache\\morgue\\192\\{627c8494-10bb-46ad-9b2e-79443f81abc0}.final": {
+      "size": 3196,
+      "sha256": "1e85e442afe05baf9a28df9f6565b76bc815c09f4687cd49f9992b995cbbf405"
+    },
+    "cache\\morgue\\22\\{af76c2ff-6641-4f05-a1a5-625896c89416}.final": {
+      "size": 13924,
+      "sha256": "04d7b3a0a8a3bd9c92e6e55c0e55c7a6a16867a9d303854e90a7cd6f6a870eed"
+    },
+    "cache\\morgue\\226\\{3d745cde-6fda-4bd0-94a5-0300340b3ae2}.final": {
+      "size": 9092,
+      "sha256": "bd3dd22d7d8b8cb30a81a23a77c6a3b274dd45de5f89c9e9d2d40dfc5b519d34"
+    },
+    "cache\\morgue\\227\\{1b34fd01-df5c-4c08-9df0-91168557c1e3}.final": {
+      "size": 4696,
+      "sha256": "e92b081e55c3f4ad607e45514cd36faaf3e6cdb7cf311f13a618a8f6f5b80516"
+    },
+    "cache\\morgue\\228\\{4c2f3431-05c1-4ed2-9e27-2dd6c66346e4}.final": {
+      "size": 15979,
+      "sha256": "4f08070e5915883099bd24dd27320ad5b7939c6d6f1dd226ff67f4e0f9a857ad"
+    },
+    "cache\\morgue\\23\\{721e1372-83fb-42dd-93e6-3851e3894d17}.final": {
+      "size": 2150,
+      "sha256": "d20738be76ac5ac28d592a6736aabf2f622f27609c5ba72931e6a6e5503acdad"
+    },
+    "cache\\morgue\\23\\{77c76f67-96cf-45b0-83f7-cca2f6215017}.final": {
+      "size": 4634,
+      "sha256": "8d19b8264f79369a339a441b708a1be012cdd062bb99c71f257ab129d70e2bc5"
+    },
+    "cache\\morgue\\23\\{f1e9533a-3289-46b7-affd-22156b6a5717}.final": {
+      "size": 4345,
+      "sha256": "650b3f75655f6dfc2603feaeca4bdd33da4c0b86c42530e965f118666969b956"
+    },
+    "cache\\morgue\\240\\{59f5d0de-ca43-4615-bc0f-a56f5edd8df0}.final": {
+      "size": 6337,
+      "sha256": "2d544d530d6eb048f2e52f95fe8ce821981935569dcf4c484fb22c2a91f7dd69"
+    },
+    "cache\\morgue\\245\\{37b54047-64b0-4720-9320-6e3f6a3cc3f5}.final": {
+      "size": 3800,
+      "sha256": "c7db0b4e3fa035ff8b6251dbf6ac34619eaa4e8399240a97f84a19536687ec5e"
+    },
+    "cache\\morgue\\247\\{c93682d5-8780-4caf-b3e0-ef57802ea0f7}.final": {
+      "size": 1433,
+      "sha256": "f9ad49de3adef74d7d6216ef8dbeccb1e924c4ce112032acf8cf2ca38c28c980"
+    },
+    "cache\\morgue\\32\\{ee5298fb-c7c9-4266-a848-b6e6a4b6cc20}.final": {
+      "size": 56667,
+      "sha256": "97c12f3f984a1a12c80d6b1b6788dcfbfb2345519549bf1d7f64f7ad0a91b3e0"
+    },
+    "cache\\morgue\\34\\{1f27c814-ec56-4171-a2c3-ea48b7abab22}.final": {
+      "size": 4443,
+      "sha256": "4e849f16c406d9686e0d2eea0834f2f947fac253f1021511dbedc4cd1bd50d5f"
+    },
+    "cache\\morgue\\34\\{87134069-3298-495d-a0e5-839abae3a422}.final": {
+      "size": 7241,
+      "sha256": "aa3dcfad9aa559a56d1168c0afdc2728756dbc82e48dbbfd25a0da0188dc5276"
+    },
+    "cache\\morgue\\41\\{f2488726-87c8-4593-a9c0-ee90b9f23d29}.final": {
+      "size": 5020,
+      "sha256": "baeccdd0b8312d0ed5416310a8260cd4cbd9bda3b26382a122f7184170b55a16"
+    },
+    "cache\\morgue\\44\\{5f6aeb62-2dd2-4c74-8b2d-704f226e712c}.final": {
+      "size": 816,
+      "sha256": "87b9ef89b21b6244fcd070104a4811a706e341553a5118ffc27efb810574cb8d"
+    },
+    "cache\\morgue\\45\\{7767ce1b-1ce2-46a4-93b0-433a7a56ff2d}.final": {
+      "size": 253,
+      "sha256": "ecf78f0ee2f754c3a9d423eb9fbf2e39a9202a6db35412aa854f26de4a823f9e"
+    },
+    "cache\\morgue\\70\\{51dec70f-5419-470a-8721-3e9279ac8746}.final": {
+      "size": 1831,
+      "sha256": "e12a5bd6b87a8184d76129d4442ffe7285f3cab08908fac8d8499f54316a231b"
+    },
+    "cache\\morgue\\84\\{08eb6715-db74-436d-8d5f-114ad053f454}.final": {
+      "size": 1588,
+      "sha256": "63698cb4c3d2eeaded2caf4af1ed9238661aaf4c83a3e9b5cd1d3496039a4237"
+    },
+    "cache\\morgue\\9\\{f8293e74-77a7-4e7a-9f2a-02c69c740e09}.final": {
+      "size": 7180,
+      "sha256": "1c9adc1110d5771ca75463f6093dd2161546df3a2f528033c512cc17c357fdc0"
+    },
+    "idb\\2728594770keeryovtasl-.sqlite": {
+      "size": 49152,
+      "sha256": "c0c53a90bd5ea5cade02fb996d86613cd1602b9684b5c34ee79570084f438055"
+    },
+    "idb\\2728594770keeryovtasl-.sqlite-shm": {
+      "size": 32768,
+      "sha256": "c2c242f8ae48a7c740560e7c441703adb88bf5040df7657f4d994388d890c157"
+    },
+    "idb\\2728594770keeryovtasl-.sqlite-wal": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ls\\data.sqlite": {
+      "size": 6144,
+      "sha256": "a34189d32117b399b595d965bfceb1a119ed126677646be6898466b9534eae17"
+    },
+    "ls\\usage": {
+      "size": 12,
+      "sha256": "6974e074a938d6e26a9a613f77e3f74e844dc0c8d852b3b31db5cbdefb50bc50"
+    }
+  }
+}

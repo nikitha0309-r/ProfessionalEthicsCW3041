@@ -1,0 +1,39 @@
+DoHabit diary recovery examination
+
+Target: Roses are red
+Result: The target note was not recovered from the supplied copied folder.
+
+Source: Firefox profile storage/default/https+++dohabit.app (supplied snapshot)
+Source files: 44. SHA-256 hashes confirm the supplied source
+and the working copy were unchanged after examination.
+
+What was found
+- IndexedDB contains four active application-state records: achievements,
+  habits, notes and user. The active notes state contains one note: Hello Diary!
+- Local storage contains the language preference and application settings.
+- Both supplied SQLite write-ahead logs are empty (0 bytes).
+- The IndexedDB and local-storage databases have no freelist pages.
+- One complete compressed state was found in unused space within a SQLite page.
+  It is a byte-identical copy of the active notes state containing Hello Diary!;
+  it is not the requested Roses are red note.
+- All 34 supplied cache bodies were decompressed and their Firefox CRC32C
+  checksums verified. They are application resources; no target phrase was found.
+
+Method
+1. Hashed all supplied files; made and verified a separate working copy.
+2. Opened SQLite databases read-only with immutable mode; integrity checks passed.
+3. Decoded Snappy local-storage values and Firefox structured-clone IndexedDB values.
+4. Searched all supplied file bytes for Roses in ASCII and UTF-16 LE/BE.
+5. Scanned SQLite files at byte offsets for complete valid Snappy blocks,
+   decoded candidate application states and checked active-cell/unused-space locations.
+6. Decoded cache bodies with Firefox-specific framed Snappy checksum verification.
+7. Rehashed the supplied files and working copy to confirm no changes.
+
+Limits
+This result applies only to the supplied copied DoHabit folder. A copied folder
+does not include deleted filesystem files or unallocated disk space. No claim of
+permanent erasure is made. Partial/overwritten records may escape this method.
+
+Readable records: indexeddb_current_records.json and localstorage_current_records.json
+Detailed results: findings.json and validated_carving_results.json
+Original-file hashes: source_manifest.json
