@@ -1,6 +1,6 @@
 # An Ethical Evaluation of DoHabit Using the ACM/IEEE-CS Software Engineering Code of Ethics
 
-**COMP3041 Professional Ethics in Computing · Coursework Part 2: Report**
+**COMP3041 Professional Ethics in Computing  Coursework Part 2: Report**
 **Submission date:** 10 December 2026
 
 ---
@@ -9,11 +9,11 @@
 
 | S.No. | Name | Student ID | Report section |
 |:---:|---|:---:|---|
-| 1 | Shawn Chan | 20590530 | Privacy & Transparency |
-| 2 | Ivan Khomiakov | 20613314 | Data Control & Portability |
-| 3 | Jeremy Mwakio Kilei | 20579147 | Accessibility,Critical Reflections & Recommendations |
+| 1 | Christopher Wood | 20683271 | Introduction & Stakeholder Analysis |
+| 2 | Shawn Chan | 20590530 | Privacy & Transparency |
+| 3 | Ivan Khomiakov | 20613314 | Data Control & Portability |
 | 4 | Nikitha Rajagopalan | 20595637 | Behavioural Influence & Ethical Theories |
-| 5 | Christopher Wood | 20683271 | Introduction & Stakeholder Analysis |
+| 5 | Jeremy Mwakio Kilei | 20579147 | Accessibility,Critical Reflections & Recommendations |
 
 ---
 
